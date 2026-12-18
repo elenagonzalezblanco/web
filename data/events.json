@@ -416,6 +416,53 @@
   ]
  },
  {
+  "id": "abb-ability-2026",
+  "date": "2026-11-26",
+  "approx": false,
+  "type": "award",
+  "role": {
+   "en": "Award",
+   "es": "Premio"
+  },
+  "title": {
+   "en": "ABB Ability™ Awards 2026 — Special Award for Outstanding Female Talent in Digitalisation",
+   "es": "Premios ABB Ability™ 2026 — Premio Especial al Talento Femenino Destacado en Digitalización"
+  },
+  "sub": {
+   "en": "ABB, with the Embassy of Sweden — for her career co-founding and leading language AI companies and her work in generative AI and NLP",
+   "es": "ABB, con la Embajada de Suecia — por su trayectoria como cofundadora y directiva de empresas de IA aplicada al lenguaje y su trabajo en IA generativa y PLN"
+  },
+  "place": {
+   "en": "Embassy of Sweden, Madrid",
+   "es": "Embajada de Suecia, Madrid"
+  },
+  "links": [
+   {
+    "href": "https://www.automaticaeinstrumentacion.com/texto-diario/mostrar/6111571/digitalizacion-enfocada-mejorar-vida-personas-protagoniza-novena-edicion-premios-abb-abilitytm-awards",
+    "label": {
+     "en": "Automática e Instrumentación",
+     "es": "Automática e Instrumentación"
+    }
+   },
+   {
+    "href": "https://www.interempresas.net/Estaciones-servicio/671286-ABB-celebra-la-novena-edicion-de-los-premios-AbilityTM-Awards.html",
+    "label": {
+     "en": "Interempresas",
+     "es": "Interempresas"
+    }
+   },
+   {
+    "href": "https://e-ficiencia.com/abb-ability-awards-digitalizacion-impacto-social/",
+    "label": {
+     "en": "e-ficiencia",
+     "es": "e-ficiencia"
+    }
+   }
+  ],
+  "image": "abb-ability-2026",
+  "focus": "40% 40%"
+ },
+ {
   "id": "murcia-diploma-2026",
   "date": "2026-06-09",
   "approx": false,
